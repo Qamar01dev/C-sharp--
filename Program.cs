@@ -10,7 +10,7 @@ namespace CsharpVS
     {
         public static void Main(string[] args)
         {
-            pro13.Run();
+            interface1.Run();
         }
     }
 }
