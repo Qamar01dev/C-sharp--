@@ -10,7 +10,7 @@ namespace CsharpVS
     {
         public static void Main(string[] args)
         {
-            interface1.Run();
+            Interface2.Run();
         }
     }
 }
