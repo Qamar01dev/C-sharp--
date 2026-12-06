@@ -10,7 +10,7 @@ namespace CsharpVS
     {
         public static void Main(string[] args)
         {
-            Interface2.Run();
+            bankingmanagementsystem.Run();
         }
     }
 }
