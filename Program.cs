@@ -10,7 +10,14 @@ namespace CsharpVS
     {
         public static void Main(string[] args)
         {
-            bankingmanagementsystem.Run();
+            GenericsPRO<int> genericsPRO = new GenericsPRO<int>();
+            genericsPRO.AddItem(10, "first");
+            genericsPRO.AddItem(20, "second");
+
+            genericsPRO.GetItem(genericsPRO.GetAllItems()[0].ToString());
+            genericsPRO.GetAllItems();
+            genericsPRO.DisplayItems();
+            genericsPRO.MainRun();
         }
     }
 }
